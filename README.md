@@ -50,18 +50,8 @@ A modern, feature-rich task management application built with Flutter that helps
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/flutter-planner.git
-   cd flutter-planner
-   ```
-
-2. **Install dependencies**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Run the app**
-   ```bash
-   flutter run
+   git clone https://github.com/subashchaulagain777/Task-Planner.git
+   cd Task-Planner
    ```
 
 ## 🏗️ Architecture
@@ -199,7 +189,6 @@ If you have any questions or need help:
 
 - **Issues**: Create an issue on GitHub
 - **Discussions**: Join our GitHub discussions
-- **Email**: Contact us at support@example.com
 
 ---
 
